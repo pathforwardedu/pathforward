@@ -5,7 +5,7 @@ export type Social = { id: "xhs" | "instagram" | "facebook"; url: string };
 export const SOCIAL: Social[] = [
   { id: "xhs", url: "" },        // 小红书 / RedNote (Xiaohongshu), e.g. https://www.xiaohongshu.com/user/profile/…
   { id: "instagram", url: "" },  // e.g. https://www.instagram.com/pathforwardedu/
-  { id: "facebook", url: "" }    // e.g. https://www.facebook.com/pathforwardedu
+  { id: "facebook", url: "https://www.facebook.com/people/PathForward/61597756163393/" }
 ];
 
 // Donation page (for example an HCB, Ko-fi or PayPal donation link). Empty = the Support page says donations are being set up.
