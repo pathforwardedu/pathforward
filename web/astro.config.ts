@@ -3,7 +3,7 @@ import starlight from "@astrojs/starlight";
 import { CATEGORIES } from "./src/data/catalog";
 
 // The site's own address. GitHub Pages serves it at the root of pathforwardedu.com (see public/CNAME);
-// the old address caelankk.github.io/pathforward-preview/ is sent here by GitHub.
+// The repository is pathforwardedu/pathforward (GitHub Pages serves its `main` branch).
 const SITE = "https://pathforwardedu.com";
 const BASE = "/";
 

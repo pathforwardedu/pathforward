@@ -1,7 +1,7 @@
 # PathForward website (multi-page)
 
 Built with Astro and Starlight. Languages: English (`/en/`), 中文 (`/zh/`), Tiếng Việt (`/vi/`), 한국어 (`/ko/`), 日本語 (`/ja/`).
-Live at https://pathforwardedu.com/ (GitHub Pages serves the `main` branch of caelankk/pathforward-preview; `public/CNAME` names the domain, and the old address caelankk.github.io/pathforward-preview/ redirects there).
+Live at https://pathforwardedu.com/ (GitHub Pages serves the `main` branch of pathforwardedu/pathforward; `public/CNAME` names the domain).
 
 ## Commands (run in this folder)
 
