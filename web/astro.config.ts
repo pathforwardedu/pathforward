@@ -9,7 +9,7 @@ const BASE = "/";
 
 // Visitor counts: Cloudflare Web Analytics (no cookies, nothing that identifies a person). Paste the token from
 // Cloudflare > Web Analytics > pathforwardedu.com > Manual setup. Empty = no counter on the site.
-const CF_ANALYTICS_TOKEN = "";
+const CF_ANALYTICS_TOKEN = "9bb8346ea6a1433cad032d1a7f4791f3";
 
 // Guide sidebar: one group per category, labels in all three languages
 const sidebar = CATEGORIES.map(c => ({
