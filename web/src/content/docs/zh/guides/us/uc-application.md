@@ -16,7 +16,7 @@ sources:
     url: https://admission.universityofcalifornia.edu/international-students/
 ---
 
-**加州大学（University of California，简称 UC）**不使用 Common App。它有自己的申请系统，用这一份申请，你就可以申请九个本科校区中的任意几个：
+<strong>加州大学（University of California，简称 UC）</strong>不使用 Common App。它有自己的申请系统，用这一份申请，你就可以申请九个本科校区中的任意几个：
 
 | | | |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ UC 不使用 Common App 的个人文书。新生申请人需要从 **8 道个人
 
 ### SAT 和 ACT
 
-**UC 在录取和奖学金评定中都不参考 SAT 或 ACT 成绩。**这和一些使用 Common App 的大学很不一样。
+<strong>UC 在录取和奖学金评定中都不参考 SAT 或 ACT 成绩。</strong>这和一些使用 Common App 的大学很不一样。
 
 ### AP、IB 和国际考试
 

@@ -58,7 +58,7 @@ sources:
 
 - **普通课程**按照学校的标准课程大纲教学。
 - **荣誉课程**内容更深入，或者进度更快。
-- **大学先修课程（Advanced Placement，AP）**是 College Board（美国大学理事会）AP 项目开设的大学水平课程。AP 考试按 1 到 5 分计分。有些大学会为达到要求的分数授予学分或课程免修资格（placement），每所大学都有自己的政策。例如：AP 生物（AP Biology）、AP 心理学（AP Psychology）、AP 微积分 AB/BC（AP Calculus AB/BC）、AP 统计（AP Statistics）、AP 美国历史（AP U.S. History）、AP 计算机科学 A（AP Computer Science A）。
+- <strong>大学先修课程（Advanced Placement，AP）</strong>是 College Board（美国大学理事会）AP 项目开设的大学水平课程。AP 考试按 1 到 5 分计分。有些大学会为达到要求的分数授予学分或课程免修资格（placement），每所大学都有自己的政策。例如：AP 生物（AP Biology）、AP 心理学（AP Psychology）、AP 微积分 AB/BC（AP Calculus AB/BC）、AP 统计（AP Statistics）、AP 美国历史（AP U.S. History）、AP 计算机科学 A（AP Computer Science A）。
 - **国际文凭课程（International Baccalaureate，IB）**：IB 文凭项目（IB Diploma Programme）是国际认可的课程项目，面向一般 16–19 岁的学生。它包括六个学科组和三个核心部分：知识论（Theory of Knowledge，TOK）、拓展论文（Extended Essay，EE），以及创造、活动与服务（Creativity, Activity, Service，CAS）。
 
 :::note[重要]

@@ -89,7 +89,7 @@ sources:
 :::note[QuestBridge 简介]
 QuestBridge 的 [National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) 让符合条件、来自低收入家庭的高三学生提前申请它的合作大学，并有机会获得四年全额奖学金。它**竞争非常激烈**，一旦匹配成功，结果通常**有约束力**。
 
-**大多数国际学生无法申请：**在美国以外生活并就读高中的学生不符合资格。符合资格的是在美国就读高中的学生（不论国籍），以及在海外读书的美国公民和永久居民。如果你在美国读高中、成绩非常拔尖、家庭收入较低，可以考虑试一试。请先阅读 [QuestBridge 官网](https://www.questbridge.org/)上的规定，也可以看 [奖学金与助学金](../financial-aid/#16-questbridge)。
+<strong>大多数国际学生无法申请：</strong>在美国以外生活并就读高中的学生不符合资格。符合资格的是在美国就读高中的学生（不论国籍），以及在海外读书的美国公民和永久居民。如果你在美国读高中、成绩非常拔尖、家庭收入较低，可以考虑试一试。请先阅读 [QuestBridge 官网](https://www.questbridge.org/)上的规定，也可以看 [奖学金与助学金](../financial-aid/#16-questbridge)。
 :::
 
 ## 第 7 步：写文书
