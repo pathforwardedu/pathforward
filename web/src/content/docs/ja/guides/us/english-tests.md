@@ -46,14 +46,16 @@ sources:
 
 **受験できる場所**
 
-- **ベトナム**：[British Council](https://www.britishcouncil.vn/) · [IDP Education](https://ielts.idp.com/)
-- **中国**：[IELTS China](https://www.chinaielts.org/) · [NEEA（IELTS）](https://ielts.neea.edu.cn/)
+- **ベトナム**：[British Council](https://takeielts.britishcouncil.org/book-ielts-test) · [IDP Education](https://bxsearch.ielts.idp.com/wizard)
+- **中国**：[中国のIELTSテストセンター](https://ielts.org/test-centres?country=chn) · [NEEA（IELTS）](https://ielts.neea.cn/)
 - **そのほかの国**：[IELTSのテストセンターを探す](https://ielts.org/test-centres) · [IELTS Online](https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts)（自宅受験、一部の国のみ）
 
 **無料の対策教材**
 
 - [IELTS公式の対策教材](https://ielts.org/take-a-test/preparation-resources)
-- [British Councilの模擬試験](https://takeielts.britishcouncil.org/)
+- [British Councilの模擬試験](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic)
+- [IELTS Ready（British Council）：無料の対策](https://takeielts.britishcouncil.org/prepare/ielts-ready)
+- [IELTS Academicの試験形式](https://ielts.org/take-a-test/test-types/ielts-academic-test)
 
 ## TOEFL iBT
 
@@ -66,14 +68,17 @@ sources:
 
 **受験できる場所**
 
-- **ベトナム**：[ETS：TOEFLの申し込み](https://www.ets.org/toefl.html) · [IIG Vietnam](https://iigvietnam.com/)（公認の試験実施機関）
-- **中国**：[ETS：TOEFL](https://www.ets.org/toefl.html) · [NEEA（TOEFL）](https://toefl.neea.cn/)
+- **ベトナム**：[ETS：TOEFLの申し込み](https://www.ets.org/toefl/test-takers/ibt/register.html) · [IIG Vietnam](https://www.iigvietnam.edu.vn/en/bai-thi/toefl-ibt-test)（公認の試験実施機関）
+- **中国**：[ETS：TOEFL中国](https://www.cn.ets.org/toefl.cn.html) · [NEEA（TOEFL）](https://toefl.neea.cn/)
 - **そのほかの国**：[TOEFLのテストセンター検索と申し込み](https://www.ets.org/toefl/test-takers/ibt/register.html)
-- **オンライン**：TOEFL iBT Home Edition（[ETS](https://www.ets.org/toefl.html)から申し込み）
+- **オンライン**：[TOEFL iBT Home Edition](https://www.ets.org/toefl/test-takers/ibt/about/testing-options/at-home.html)（自宅で受験）
 
 **無料の対策教材**
 
-- [ETS：TOEFL公式の対策教材](https://www.ets.org/toefl.html)（無料の模擬試験と3か月の学習プランがあります）
+- [ETS：TOEFL公式の対策教材](https://www.ets.org/toefl/test-takers/ibt/prepare.html)
+- [TOEFL TestReady：無料の模擬試験](https://goglobal.ets.org/try-the-toefl-test-for-free)
+- [ETS：TOEFLの3か月学習プラン](https://www.ets.org/toefl/blog/the-ultimate-3-month-study-plan-for-the-toefl-ibt-test-2026.html)
+- [TOEFL iBT：公式の試験内容](https://www.ets.org/toefl/test-takers/ibt/about/content.html)
 
 ## Duolingo English Test
 
@@ -94,7 +99,7 @@ sources:
 - 安定したインターネット接続
 - 静かで、ほかの人がいない、明るい部屋
 
-**無料の対策教材**：[公式サイト](https://englishtest.duolingo.com/)で、サンプル問題や無料の模擬試験を利用できます。
+**無料の対策教材**：[無料の模擬試験](https://englishtest.duolingo.com/practice)（無料アカウントが必要）と、[公式サイト](https://englishtest.duolingo.com/)のサンプル問題を利用できます。
 
 ---
 

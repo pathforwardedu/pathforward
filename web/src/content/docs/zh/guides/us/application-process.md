@@ -10,6 +10,10 @@ keyPoints:
 sources:
   - name: Common App
     url: https://www.commonapp.org/
+  - name: University of California Admissions
+    url: https://admission.universityofcalifornia.edu/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
   - name: College Board
     url: https://www.collegeboard.org/
   - name: EducationUSA
@@ -70,11 +74,23 @@ sources:
 - **荣誉**：列出重要的学术奖项或成就。
 - **考试成绩**：如有需要，提供 SAT、ACT、TOEFL、IELTS、Duolingo English Test、AP 或其他考试成绩。
 
-## 第 6 步：开始填写申请
+## 第 6 步：选择申请途径并开始填写
 
-许多大学使用 [Common App](https://www.commonapp.org/)（通用申请系统），有些使用自己的申请系统。在 Common App 上，你通常要填写教育背景、家庭、活动、荣誉、考试和个人信息。之后，每所大学还可能有自己的额外要求。
+美国大学并不都使用同一个申请系统。根据你名单上的学校，你可能会用到：
 
-**使用同一个申请平台，并不代表每所大学的要求都一样。**
+- **[Common App](https://www.commonapp.org/)**（通用申请系统）：1200 多所大学使用。
+- **UC 申请系统**：加州大学（University of California）为旗下九个本科校区设立的独立系统。UC 不使用 Common App。见 [加州大学（UC）申请](../uc-application/)。
+- **QuestBridge**：面向低收入家庭优秀学生的独立申请途径（见下方说明）。
+
+同一个申请季里，你可以同时使用不止一个系统。
+
+在 Common App 上，你通常要填写教育背景、家庭、活动、荣誉、考试和个人信息。之后，每所大学还可能有自己的额外要求。**使用同一个申请平台，并不代表每所大学的要求都一样。**
+
+:::note[QuestBridge 简介]
+QuestBridge 的 [National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) 让符合条件、来自低收入家庭的高三学生提前申请它的合作大学，并有机会获得四年全额奖学金。它**竞争非常激烈**，一旦匹配成功，结果通常**有约束力**。
+
+**大多数国际学生无法申请：**在美国以外生活并就读高中的学生不符合资格。符合资格的是在美国就读高中的学生（不论国籍），以及在海外读书的美国公民和永久居民。如果你在美国读高中、成绩非常拔尖、家庭收入较低，可以考虑试一试。请先阅读 [QuestBridge 官网](https://www.questbridge.org/)上的规定，也可以看 [奖学金与助学金](../financial-aid/#16-questbridge)。
+:::
 
 ## 第 7 步：写文书
 
@@ -127,7 +143,7 @@ sources:
 | --- | --- |
 | 高二秋季至春季 | 探索专业和大学；了解 SAT/ACT 和英语考试；继续参加有意义的活动；了解费用和资助 |
 | 高二春季至夏季 | 列出保底校、匹配校和冲刺校名单；如有需要，参加考试；了解申请要求；开始构思文书；了解奖学金 |
-| 升高三前的暑假 | 确定最终选校名单；创建 Common App 账户；开始写个人文书；整理活动和荣誉；查看每所大学的要求；联系可能的推荐人 |
+| 升高三前的暑假 | 确定最终选校名单；创建 Common App 账户（如果申请 UC，也创建 UC 申请账户，8 月 1 日开放）；开始写个人文书；整理活动和荣誉；查看每所大学的要求；联系可能的推荐人 |
 | 高三秋季 | 完成申请和补充文书；请推荐人提交推荐信；如果选择 Early Action 或 Early Decision，按时提交；完成经济资助的各项要求 |
 | 高三冬季 | 提交 Regular Decision 申请；查看申请人门户；补交缺失材料 |
 | 收到结果后 | 比较录取结果、经济资助、总费用、专业项目和校园环境 |

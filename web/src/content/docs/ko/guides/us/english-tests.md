@@ -46,14 +46,16 @@ sources:
 
 **응시 장소**
 
-- **베트남**: [British Council](https://www.britishcouncil.vn/) · [IDP Education](https://ielts.idp.com/)
-- **중국**: [IELTS China](https://www.chinaielts.org/) · [NEEA (IELTS)](https://ielts.neea.edu.cn/)
+- **베트남**: [British Council](https://takeielts.britishcouncil.org/book-ielts-test) · [IDP Education](https://bxsearch.ielts.idp.com/wizard)
+- **중국**: [중국 IELTS 시험장](https://ielts.org/test-centres?country=chn) · [NEEA (IELTS)](https://ielts.neea.cn/)
 - **다른 나라**: [IELTS 시험장 찾기](https://ielts.org/test-centres) · [IELTS Online](https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts) (집에서 응시, 일부 국가만 가능)
 
 **무료 준비 자료**
 
 - [IELTS 공식 준비 자료](https://ielts.org/take-a-test/preparation-resources)
-- [British Council 모의고사](https://takeielts.britishcouncil.org/)
+- [British Council 모의고사](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic)
+- [IELTS Ready (British Council): 무료 준비 자료](https://takeielts.britishcouncil.org/prepare/ielts-ready)
+- [IELTS Academic 시험 형식](https://ielts.org/take-a-test/test-types/ielts-academic-test)
 
 ## TOEFL iBT
 
@@ -66,14 +68,17 @@ sources:
 
 **응시 장소**
 
-- **베트남**: [ETS: TOEFL 등록](https://www.ets.org/toefl.html) · [IIG Vietnam](https://iigvietnam.com/), 공인 시험 기관
-- **중국**: [ETS: TOEFL](https://www.ets.org/toefl.html) · [NEEA (TOEFL)](https://toefl.neea.cn/)
+- **베트남**: [ETS: TOEFL 등록](https://www.ets.org/toefl/test-takers/ibt/register.html) · [IIG Vietnam](https://www.iigvietnam.edu.vn/en/bai-thi/toefl-ibt-test), 공인 시험 기관
+- **중국**: [ETS: TOEFL 중국](https://www.cn.ets.org/toefl.cn.html) · [NEEA (TOEFL)](https://toefl.neea.cn/)
 - **다른 나라**: [TOEFL 시험장 찾기와 등록](https://www.ets.org/toefl/test-takers/ibt/register.html)
-- **온라인**: TOEFL iBT Home Edition, [ETS](https://www.ets.org/toefl.html)에서 신청
+- **온라인**: [TOEFL iBT Home Edition](https://www.ets.org/toefl/test-takers/ibt/about/testing-options/at-home.html), 집에서 응시
 
 **무료 준비 자료**
 
-- [ETS: TOEFL 공식 준비 자료](https://www.ets.org/toefl.html): 무료 모의고사와 3개월 학습 계획 포함
+- [ETS: TOEFL 공식 준비 자료](https://www.ets.org/toefl/test-takers/ibt/prepare.html)
+- [TOEFL TestReady: 무료 모의고사](https://goglobal.ets.org/try-the-toefl-test-for-free)
+- [ETS: 3개월 TOEFL 학습 계획](https://www.ets.org/toefl/blog/the-ultimate-3-month-study-plan-for-the-toefl-ibt-test-2026.html)
+- [TOEFL iBT: 공식 시험 구성](https://www.ets.org/toefl/test-takers/ibt/about/content.html)
 
 ## Duolingo English Test
 
@@ -94,7 +99,7 @@ sources:
 - 안정적인 인터넷 연결
 - 조용하고, 혼자 쓸 수 있고, 조명이 밝은 방
 
-**무료 준비 자료**: [공식 사이트](https://englishtest.duolingo.com/)에서 예시 문제와 무료 모의고사를 이용할 수 있습니다.
+**무료 준비 자료**: [무료 모의고사](https://englishtest.duolingo.com/practice)(무료 계정 필요)와 [공식 사이트](https://englishtest.duolingo.com/)의 예시 문제를 이용할 수 있습니다.
 
 ---
 

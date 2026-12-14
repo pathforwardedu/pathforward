@@ -19,6 +19,7 @@ export const CATEGORIES: Category[] = [
   ] },
   { id: "apply", label: { en: "Apply", zh: "申请", vi: "Nộp hồ sơ", ko: "지원하기", ja: "出願" }, guides: [
     { slug: "application-process", title: { en: "The application process", zh: "申请流程", vi: "Quy trình nộp hồ sơ", ko: "지원 절차", ja: "出願の流れ" } },
+    { slug: "uc-application", title: { en: "The UC application", zh: "加州大学（UC）申请", vi: "Nộp hồ sơ vào Đại học California (UC)", ko: "캘리포니아 대학교(UC) 지원", ja: "カリフォルニア大学（UC）への出願" } },
     { slug: "applying-from-abroad", title: { en: "Applying from your country", zh: "从你所在的国家申请", vi: "Nộp hồ sơ từ quốc gia của bạn", ko: "내 나라에서 지원하기", ja: "自分の国から出願する" } }
   ] },
   { id: "costs", label: { en: "Costs and aid", zh: "费用与奖学金", vi: "Chi phí và học bổng", ko: "학비와 장학금", ja: "費用と奨学金" }, guides: [

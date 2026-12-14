@@ -41,15 +41,16 @@ Testing policies vary by university and admission cycle. Always check the latest
 
 **Official registration and information**
 
-- [College Board: SAT](https://satsuite.collegeboard.org/sat), including registration and test center search
-- **Vietnam**: [IIG Vietnam](https://iigvietnam.com/), the official SAT information provider
-- **China**: [College Board: SAT registration](https://satsuite.collegeboard.org/sat), including rules for international test takers. SAT testing in mainland China is limited and some test locations may have eligibility restrictions. Students may consider testing in Hong Kong or Macau.
+- [College Board: SAT registration](https://satsuite.collegeboard.org/sat/registration) · [SAT test center search](https://satsuite.collegeboard.org/sat/test-center-search)
+- **Vietnam**: [IIG Vietnam: SAT](https://iigvietnam.com/en/bai-thi/bai-thi-sat), the official SAT information provider
+- **China**: [College Board: international testing policies](https://satsuite.collegeboard.org/sat/registration/international-testing/policies), the rules for testing outside the United States. SAT testing in mainland China is limited and some test locations may have eligibility restrictions. Students may consider testing in Hong Kong or Macau.
 
 **Free preparation**
 
-- [Khan Academy: Digital SAT](https://www.khanacademy.org/digital-sat)
+- [Khan Academy: Digital SAT](https://www.khanacademy.org/test-prep/digital-sat)
 - [College Board: Student Question Bank](https://satsuite.collegeboard.org/practice/student-question-bank)
-- [Bluebook practice tests](https://bluebook.collegeboard.org/)
+- [Bluebook practice tests](https://bluebook.collegeboard.org/students/practice)
+- [College Board: SAT practice and preparation](https://satsuite.collegeboard.org/practice)
 
 You can take the SAT more than once. Some universities accept **superscores**, which combine your highest section scores from different test dates.
 
@@ -65,12 +66,15 @@ You can take the SAT more than once. Some universities accept **superscores**, w
 
 **Official registration and information**
 
-- [ACT](https://www.act.org/) and [MyACT registration](https://my.act.org/), for both China and Vietnam
-- Check the ACT website for international registration, test locations and contact information.
+- [ACT International](https://global.act.org/) · [MyACT registration](https://my.act.org/)
+- **Vietnam**: [EMG Education: ACT testing information](https://emg.vn/en/act-test). Register on MyACT.
+- **China**: register on MyACT. See also [questions about registering internationally](https://global.act.org/content/global/en/products-and-services/the-act-non-us/registration/questions-about-registering-for-the-act-test-international.html) and [ACT international contact information](https://global.act.org/content/global/en/contact.html).
 
 **Free preparation**
 
 - [ACT: free practice tests and preparation](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html)
+- [ACT: official sample questions](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep/act-online-test-sample-questions.html)
+- [ACT: official preparation resources](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html)
 
 ## Advanced Placement (AP)
 
@@ -92,7 +96,7 @@ Each university decides which AP scores earn credit or placement.
 
 **Official information**
 
-- [AP Students (College Board)](https://apstudents.collegeboard.org/): courses, subjects and the exam calendar
+- [AP Students (College Board)](https://apstudents.collegeboard.org/) · [AP courses and subjects](https://apstudents.collegeboard.org/courses) · [AP exam calendar](https://apstudents.collegeboard.org/calendar)
 - [AP credit policy search](https://apstudents.collegeboard.org/getting-credit-placement/search-policies): see how a university uses AP scores
 
 ---

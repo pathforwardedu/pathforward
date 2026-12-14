@@ -41,15 +41,16 @@ Chính sách về điểm thi khác nhau tùy trường và tùy mùa tuyển si
 
 **Đăng ký và thông tin chính thức**
 
-- [College Board: SAT](https://satsuite.collegeboard.org/sat), gồm đăng ký thi và tra cứu địa điểm thi
-- **Việt Nam**: [IIG Vietnam](https://iigvietnam.com/), đơn vị cung cấp thông tin SAT chính thức
-- **Trung Quốc**: [College Board: đăng ký SAT](https://satsuite.collegeboard.org/sat), gồm cả quy định dành cho thí sinh quốc tế. Việc thi SAT ở Trung Quốc đại lục bị hạn chế và một số địa điểm thi có thể giới hạn đối tượng được dự thi. Học sinh có thể cân nhắc thi ở Hồng Kông hoặc Ma Cao.
+- [College Board: đăng ký SAT](https://satsuite.collegeboard.org/sat/registration) · [Tra cứu địa điểm thi SAT](https://satsuite.collegeboard.org/sat/test-center-search)
+- **Việt Nam**: [IIG Vietnam: SAT](https://iigvietnam.com/en/bai-thi/bai-thi-sat), đơn vị cung cấp thông tin SAT chính thức
+- **Trung Quốc**: [College Board: quy định cho thí sinh quốc tế](https://satsuite.collegeboard.org/sat/registration/international-testing/policies), áp dụng cho thí sinh thi ngoài Hoa Kỳ. Việc thi SAT ở Trung Quốc đại lục bị hạn chế và một số địa điểm thi có thể giới hạn đối tượng được dự thi. Học sinh có thể cân nhắc thi ở Hồng Kông hoặc Ma Cao.
 
 **Luyện thi miễn phí**
 
-- [Khan Academy: Digital SAT](https://www.khanacademy.org/digital-sat)
+- [Khan Academy: Digital SAT](https://www.khanacademy.org/test-prep/digital-sat)
 - [College Board: Student Question Bank](https://satsuite.collegeboard.org/practice/student-question-bank)
-- [Bài thi thử trên Bluebook](https://bluebook.collegeboard.org/)
+- [Bài thi thử trên Bluebook](https://bluebook.collegeboard.org/students/practice)
+- [College Board: luyện tập và chuẩn bị cho SAT](https://satsuite.collegeboard.org/practice)
 
 Bạn có thể thi SAT nhiều lần. Một số trường chấp nhận **superscore**, tức là ghép điểm cao nhất của từng phần thi từ các lần thi khác nhau.
 
@@ -65,12 +66,15 @@ Bạn có thể thi SAT nhiều lần. Một số trường chấp nhận **supe
 
 **Đăng ký và thông tin chính thức**
 
-- [ACT](https://www.act.org/) và [đăng ký qua MyACT](https://my.act.org/), cho cả Trung Quốc và Việt Nam
-- Xem trang web ACT để biết thông tin đăng ký dành cho thí sinh quốc tế, địa điểm thi và thông tin liên hệ.
+- [ACT International](https://global.act.org/) · [đăng ký qua MyACT](https://my.act.org/)
+- **Việt Nam**: [EMG Education: thông tin kỳ thi ACT](https://emg.vn/en/act-test). Đăng ký qua MyACT.
+- **Trung Quốc**: đăng ký qua MyACT. Xem thêm [câu hỏi thường gặp về đăng ký cho thí sinh quốc tế](https://global.act.org/content/global/en/products-and-services/the-act-non-us/registration/questions-about-registering-for-the-act-test-international.html) và [thông tin liên hệ ACT quốc tế](https://global.act.org/content/global/en/contact.html).
 
 **Luyện thi miễn phí**
 
 - [ACT: bài thi thử và tài liệu luyện thi miễn phí](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html)
+- [ACT: câu hỏi mẫu chính thức](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep/act-online-test-sample-questions.html)
+- [ACT: tài liệu luyện thi chính thức](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html)
 
 ## Advanced Placement (AP)
 
@@ -92,7 +96,7 @@ Mỗi trường đại học tự quyết định mức điểm AP nào được
 
 **Thông tin chính thức**
 
-- [AP Students (College Board)](https://apstudents.collegeboard.org/): các khóa học, môn thi và lịch thi
+- [AP Students (College Board)](https://apstudents.collegeboard.org/) · [Các khóa học và môn thi AP](https://apstudents.collegeboard.org/courses) · [Lịch thi AP](https://apstudents.collegeboard.org/calendar)
 - [Tra cứu chính sách tín chỉ AP](https://apstudents.collegeboard.org/getting-credit-placement/search-policies): xem một trường đại học sử dụng điểm AP như thế nào
 
 ---

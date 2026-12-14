@@ -21,6 +21,8 @@ const TOOL = {
   "timeline": { en: "Application timeline", zh: "申请时间线", vi: "Lịch nộp hồ sơ" }
 };
 const q = s => JSON.stringify(s);
+// Support page title (its other text is in src/i18n/more/support.ts)
+const SUPPORT = { en: "Support us", zh: "支持我们", vi: "Ủng hộ chúng tôi", ko: "후원하기", ja: "支援する" };
 // tool pages use the tool's own one-line description (catalog.ts for en/zh/vi, the locale files for ko/ja)
 const { TOOLS: CAT } = await import("../src/data/catalog.ts");
 const toolDesc = (slug, lang) => (LOC[lang] && LOC[lang][`tool.${slug}.desc`]) ?? CAT.find(x => x.slug === slug)?.desc?.[lang] ?? t(lang, "site.desc");
@@ -39,7 +41,8 @@ const pages = [
   { file: "tools/timeline", title: l => toolTitle("timeline", l), comp: "Timeline" },
   { file: "about", title: l => t(l, "about.title"), comp: "Pages", props: 'page="about"' },
   { file: "ask", title: l => t(l, "ask.title"), comp: "Ask" },
-  { file: "privacy", title: l => t(l, "pv.page"), comp: "Pages", props: 'page="privacy"' }
+  { file: "privacy", title: l => t(l, "pv.page"), comp: "Pages", props: 'page="privacy"' },
+  { file: "support", title: l => SUPPORT[l], comp: "Pages", props: 'page="support"' }
 ];
 
 for (const lang of ["en", "zh", "vi", "ko", "ja"]) {

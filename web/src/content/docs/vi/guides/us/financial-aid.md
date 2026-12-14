@@ -12,6 +12,8 @@ sources:
     url: https://cssprofile.collegeboard.org/
   - name: EducationUSA
     url: https://educationusa.state.gov/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
 ---
 
 Du học Mỹ có thể rất tốn kém, nhưng một số trường đại học có cấp học bổng và hỗ trợ tài chính cho sinh viên quốc tế.
@@ -162,6 +164,17 @@ Hãy luôn bắt đầu từ các nguồn chính thức:
 - **Trang hỗ trợ tài chính của trường**: các trang như International Student Financial Aid, Scholarships, Cost of Attendance, Financial Aid Requirements và International Admissions.
 - **[EducationUSA](https://educationusa.state.gov/)**: thông tin về cách chi trả cho việc du học Mỹ và các cơ hội dành cho sinh viên quốc tế.
 - **[College Board](https://cssprofile.collegeboard.org/)**: CSS Profile, IDOC, danh sách các trường tham gia và hướng dẫn về giấy tờ.
+
+## 16. QuestBridge
+
+[QuestBridge](https://www.questbridge.org/) là một tổ chức phi lợi nhuận kết nối học sinh giỏi đến từ gia đình thu nhập thấp với các trường đại học hàng đầu của Mỹ. Có hai chương trình dành cho học sinh trung học:
+
+- **[National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) (lớp 12)**: nộp hồ sơ vào các trường đối tác của QuestBridge và được xét học bổng toàn phần bốn năm, có thể chi trả học phí, nhà ở và ăn uống, sách vở và đi lại. Kết quả ghép (match) thường mang tính ràng buộc.
+- **[College Prep Scholars](https://www.questbridge.org/apply-to-college/programs/college-prep-scholars-program/apply) (lớp 11)**: tài liệu chuẩn bị vào đại học, học bổng chương trình hè và hỗ trợ làm hồ sơ.
+
+:::caution[Cạnh tranh rất gay gắt, và phần lớn học sinh quốc tế không đủ điều kiện]
+Học sinh **sống và học trung học ngoài nước Mỹ không thể nộp hồ sơ**. Học sinh đang học trung học tại Mỹ (bất kể quốc tịch) và công dân, thường trú nhân Mỹ đang học ở nước ngoài thì có thể nộp. Ngay cả khi đủ điều kiện, mức độ cạnh tranh vẫn rất cao. Nếu bạn học trung học ở Mỹ, là học sinh xuất sắc và gia đình có thu nhập thấp, bạn có thể thử. Hãy kiểm tra điều kiện và hạn nộp trên trang web chính thức trước.
+:::
 
 ## Danh sách kiểm tra về hỗ trợ tài chính
 

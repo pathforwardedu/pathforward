@@ -41,15 +41,16 @@ sources:
 
 **公式の申し込み・情報**
 
-- [College Board：SAT](https://satsuite.collegeboard.org/sat)（申し込みや試験会場の検索もできます）
-- **ベトナム**：[IIG Vietnam](https://iigvietnam.com/)（SATの公式情報提供機関）
-- **中国**：[College Board：SATの申し込み](https://satsuite.collegeboard.org/sat)（海外の受験者向けのルールも掲載されています）。中国本土でのSATの受験機会は限られており、受験資格に制限がある会場もあります。香港やマカオでの受験を検討してもよいでしょう。
+- [College Board：SATの申し込み](https://satsuite.collegeboard.org/sat/registration) · [SATの試験会場を探す](https://satsuite.collegeboard.org/sat/test-center-search)
+- **ベトナム**：[IIG Vietnam：SAT](https://iigvietnam.com/en/bai-thi/bai-thi-sat)（SATの公式情報提供機関）
+- **中国**：[College Board：海外受験のルール](https://satsuite.collegeboard.org/sat/registration/international-testing/policies)（アメリカ国外の受験者向け）。中国本土でのSATの受験機会は限られており、受験資格に制限がある会場もあります。香港やマカオでの受験を検討してもよいでしょう。
 
 **無料の対策教材**
 
-- [Khan Academy：Digital SAT](https://www.khanacademy.org/digital-sat)
+- [Khan Academy：Digital SAT](https://www.khanacademy.org/test-prep/digital-sat)
 - [College Board：Student Question Bank（問題集）](https://satsuite.collegeboard.org/practice/student-question-bank)
-- [Bluebookの模擬試験](https://bluebook.collegeboard.org/)
+- [Bluebookの模擬試験](https://bluebook.collegeboard.org/students/practice)
+- [College Board：SATの練習と対策](https://satsuite.collegeboard.org/practice)
 
 SATは複数回受験できます。異なる受験日のセクションごとの最高点を組み合わせた**スーパースコア**（superscore）を認める大学もあります。
 
@@ -65,12 +66,15 @@ SATは複数回受験できます。異なる受験日のセクションごと�
 
 **公式の申し込み・情報**
 
-- [ACT](https://www.act.org/)と[MyACTでの申し込み](https://my.act.org/)（中国・ベトナム共通）
-- 海外での申し込み方法、試験会場、問い合わせ先は、ACTのウェブサイトで確認してください。
+- [ACT International](https://global.act.org/) · [MyACTでの申し込み](https://my.act.org/)
+- **ベトナム**：[EMG Education：ACTの試験情報](https://emg.vn/en/act-test)。申し込みはMyACTで行います。
+- **中国**：申し込みはMyACTで行います。[海外受験者向けの申し込みFAQ](https://global.act.org/content/global/en/products-and-services/the-act-non-us/registration/questions-about-registering-for-the-act-test-international.html)と[ACTの海外向け問い合わせ先](https://global.act.org/content/global/en/contact.html)も参考にしてください。
 
 **無料の対策教材**
 
 - [ACT：無料の模擬試験と対策](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html)
+- [ACT：公式のサンプル問題](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep/act-online-test-sample-questions.html)
+- [ACT：公式の対策教材](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html)
 
 ## Advanced Placement（AP）
 
@@ -92,7 +96,7 @@ APには多くの科目があります。大学レベルの学習に取り組む
 
 **公式情報**
 
-- [AP Students（College Board）](https://apstudents.collegeboard.org/)：授業、科目、試験日程
+- [AP Students（College Board）](https://apstudents.collegeboard.org/) · [APの授業と科目](https://apstudents.collegeboard.org/courses) · [APの試験日程](https://apstudents.collegeboard.org/calendar)
 - [APの単位認定方針の検索](https://apstudents.collegeboard.org/getting-credit-placement/search-policies)：大学がAPのスコアをどう扱っているかを確認できます
 
 ---

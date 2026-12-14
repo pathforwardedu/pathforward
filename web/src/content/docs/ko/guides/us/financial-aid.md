@@ -12,6 +12,8 @@ sources:
     url: https://cssprofile.collegeboard.org/
   - name: EducationUSA
     url: https://educationusa.state.gov/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
 ---
 
 미국 유학은 비용이 많이 들 수 있지만, 일부 대학은 유학생에게도 장학금과 재정 지원을 제공합니다.
@@ -162,6 +164,17 @@ FAFSA, CSS Profile, IDOC은 서로 다릅니다.
 - **대학의 재정 지원 웹사이트**: International Student Financial Aid(유학생 재정 지원), Scholarships(장학금), Cost of Attendance(총 학업 비용), Financial Aid Requirements(재정 지원 요건), International Admissions(유학생 입학) 같은 페이지.
 - **[EducationUSA](https://educationusa.state.gov/)**: 미국 유학 비용 마련 방법과 유학생을 위한 기회.
 - **[College Board](https://cssprofile.collegeboard.org/)**: CSS Profile, IDOC, 참여 대학, 서류 안내.
+
+## 16. QuestBridge
+
+[QuestBridge](https://www.questbridge.org/)는 학업 성취가 뛰어난 저소득 가정 학생과 미국의 주요 대학을 연결해 주는 비영리 단체입니다. 고등학생이 참여할 수 있는 프로그램은 두 가지입니다.
+
+- **[National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) (12학년)**: QuestBridge의 파트너 대학에 지원하고, 학비, 주거비와 식비, 교재비, 교통비를 포함할 수 있는 4년 전액 장학금 대상으로 심사받을 수 있습니다. 매칭 결과는 보통 구속력이 있습니다.
+- **[College Prep Scholars](https://www.questbridge.org/apply-to-college/programs/college-prep-scholars-program/apply) (11학년)**: 대학 진학 준비 자료, 여름 프로그램 장학금, 지원 과정 도움을 받을 수 있습니다.
+
+:::caution[선발이 매우 까다롭고, 대부분의 유학생은 지원 자격이 없습니다]
+**미국 밖에 거주하며 미국 밖에서 고등학교에 다니는 학생은 지원할 수 없습니다.** 미국에서 고등학교에 다니는 학생(국적과 관계없이)과 해외에서 공부하는 미국 시민권자 및 영주권자는 지원할 수 있습니다. 자격이 되는 학생에게도 선발 경쟁은 매우 치열합니다. 미국 고등학교에 다니고 있고 저소득 가정의 최상위권 학생이라면 도전해 볼 만할 수도 있습니다. 먼저 공식 웹사이트에서 자격 요건과 마감일을 확인하세요.
+:::
 
 ## 재정 지원 체크리스트
 

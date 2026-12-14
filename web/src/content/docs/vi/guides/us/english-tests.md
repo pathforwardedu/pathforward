@@ -46,14 +46,16 @@ Các trường có thể đặt mức điểm tối thiểu khác nhau. Một s�
 
 **Nơi thi**
 
-- **Việt Nam**: [British Council](https://www.britishcouncil.vn/) · [IDP Education](https://ielts.idp.com/)
-- **Trung Quốc**: [IELTS China](https://www.chinaielts.org/) · [NEEA (IELTS)](https://ielts.neea.edu.cn/)
+- **Việt Nam**: [British Council](https://takeielts.britishcouncil.org/book-ielts-test) · [IDP Education](https://bxsearch.ielts.idp.com/wizard)
+- **Trung Quốc**: [Trung tâm thi IELTS ở Trung Quốc](https://ielts.org/test-centres?country=chn) · [NEEA (IELTS)](https://ielts.neea.cn/)
 - **Quốc gia khác**: [Tìm trung tâm thi IELTS](https://ielts.org/test-centres) · [IELTS Online](https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts) (thi tại nhà, chỉ có ở một số quốc gia)
 
 **Luyện thi miễn phí**
 
 - [Tài liệu luyện thi IELTS chính thức](https://ielts.org/take-a-test/preparation-resources)
-- [Bài thi thử của British Council](https://takeielts.britishcouncil.org/)
+- [Bài thi thử của British Council](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic)
+- [IELTS Ready (British Council): luyện thi miễn phí](https://takeielts.britishcouncil.org/prepare/ielts-ready)
+- [Cấu trúc bài thi IELTS Academic](https://ielts.org/take-a-test/test-types/ielts-academic-test)
 
 ## TOEFL iBT
 
@@ -66,14 +68,17 @@ Các trường có thể đặt mức điểm tối thiểu khác nhau. Một s�
 
 **Nơi thi**
 
-- **Việt Nam**: [ETS: đăng ký TOEFL](https://www.ets.org/toefl.html) · [IIG Vietnam](https://iigvietnam.com/), đơn vị tổ chức thi được ủy quyền
-- **Trung Quốc**: [ETS: TOEFL](https://www.ets.org/toefl.html) · [NEEA (TOEFL)](https://toefl.neea.cn/)
+- **Việt Nam**: [ETS: đăng ký TOEFL](https://www.ets.org/toefl/test-takers/ibt/register.html) · [IIG Vietnam](https://www.iigvietnam.edu.vn/en/bai-thi/toefl-ibt-test), đơn vị tổ chức thi được ủy quyền
+- **Trung Quốc**: [ETS: TOEFL Trung Quốc](https://www.cn.ets.org/toefl.cn.html) · [NEEA (TOEFL)](https://toefl.neea.cn/)
 - **Quốc gia khác**: [Tìm trung tâm thi TOEFL và đăng ký](https://www.ets.org/toefl/test-takers/ibt/register.html)
-- **Trực tuyến**: TOEFL iBT Home Edition, qua [ETS](https://www.ets.org/toefl.html)
+- **Trực tuyến**: [TOEFL iBT Home Edition](https://www.ets.org/toefl/test-takers/ibt/about/testing-options/at-home.html), thi tại nhà
 
 **Luyện thi miễn phí**
 
-- [ETS: tài liệu luyện thi TOEFL chính thức](https://www.ets.org/toefl.html), gồm một bài thi thử miễn phí và một kế hoạch học trong ba tháng
+- [ETS: tài liệu luyện thi TOEFL chính thức](https://www.ets.org/toefl/test-takers/ibt/prepare.html)
+- [TOEFL TestReady: bài thi thử miễn phí](https://goglobal.ets.org/try-the-toefl-test-for-free)
+- [ETS: kế hoạch học TOEFL trong ba tháng](https://www.ets.org/toefl/blog/the-ultimate-3-month-study-plan-for-the-toefl-ibt-test-2026.html)
+- [TOEFL iBT: nội dung bài thi chính thức](https://www.ets.org/toefl/test-takers/ibt/about/content.html)
 
 ## Duolingo English Test
 
@@ -94,7 +99,7 @@ Các trường có thể đặt mức điểm tối thiểu khác nhau. Một s�
 - Kết nối internet ổn định
 - Một phòng yên tĩnh, riêng tư và đủ ánh sáng
 
-**Luyện thi miễn phí**: câu hỏi mẫu và một bài thi thử miễn phí trên [trang web chính thức](https://englishtest.duolingo.com/).
+**Luyện thi miễn phí**: [bài thi thử miễn phí](https://englishtest.duolingo.com/practice) (cần tạo tài khoản miễn phí) và câu hỏi mẫu trên [trang web chính thức](https://englishtest.duolingo.com/).
 
 ---
 

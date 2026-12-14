@@ -10,6 +10,10 @@ keyPoints:
 sources:
   - name: Common App
     url: https://www.commonapp.org/
+  - name: University of California Admissions
+    url: https://admission.universityofcalifornia.edu/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
   - name: College Board
     url: https://www.collegeboard.org/
   - name: EducationUSA
@@ -70,11 +74,23 @@ Hãy luôn kiểm tra chính sách chính thức của từng trường, vì h�
 - **Giải thưởng** (honors): danh sách các giải thưởng hoặc thành tích học tập quan trọng.
 - **Điểm thi**: SAT, ACT, TOEFL, IELTS, Duolingo English Test, AP hoặc các điểm thi khác, nếu cần.
 
-## Bước 6: Bắt đầu điền đơn
+## Bước 6: Chọn cách nộp hồ sơ và bắt đầu điền đơn
 
-Nhiều trường dùng [Common App](https://www.commonapp.org/); một số trường dùng hệ thống riêng. Trên Common App, bạn thường điền thông tin về quá trình học tập, gia đình, hoạt động, giải thưởng, bài thi và thông tin cá nhân. Sau đó, mỗi trường có thể thêm yêu cầu riêng.
+Các trường đại học Mỹ không dùng chung một hệ thống nộp hồ sơ. Tùy vào các trường trong danh sách của bạn, bạn có thể dùng:
 
-**Dùng chung một nền tảng nộp hồ sơ không có nghĩa là trường nào cũng có yêu cầu giống nhau.**
+- **[Common App](https://www.commonapp.org/)**: hơn 1.200 trường cao đẳng và đại học sử dụng.
+- **Hồ sơ UC**: hệ thống riêng của Đại học California (University of California) cho chín cơ sở đào tạo đại học. UC không dùng Common App. Xem [Nộp hồ sơ vào Đại học California (UC)](../uc-application/).
+- **QuestBridge**: một con đường riêng dành cho học sinh giỏi đến từ gia đình thu nhập thấp (xem ghi chú bên dưới).
+
+Bạn có thể dùng nhiều hệ thống trong cùng một mùa nộp hồ sơ.
+
+Trên Common App, bạn thường điền thông tin về quá trình học tập, gia đình, hoạt động, giải thưởng, bài thi và thông tin cá nhân. Sau đó, mỗi trường có thể thêm yêu cầu riêng. **Dùng chung một nền tảng nộp hồ sơ không có nghĩa là trường nào cũng có yêu cầu giống nhau.**
+
+:::note[Tóm tắt về QuestBridge]
+[National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) của QuestBridge cho phép học sinh lớp 12 đủ điều kiện, đến từ gia đình thu nhập thấp, nộp hồ sơ sớm vào các trường đối tác và được xét học bổng toàn phần bốn năm. Chương trình này **cạnh tranh rất gay gắt**, và nếu bạn được ghép (match), kết quả thường **mang tính ràng buộc**.
+
+**Phần lớn học sinh quốc tế không thể nộp:** học sinh sống và học trung học ngoài nước Mỹ không đủ điều kiện. Chương trình mở cho học sinh đang học trung học tại Mỹ (bất kể quốc tịch) và công dân, thường trú nhân Mỹ đang học ở nước ngoài. Nếu bạn học trung học ở Mỹ, là học sinh xuất sắc và gia đình có thu nhập thấp, bạn có thể thử. Hãy đọc quy định trên [trang web QuestBridge](https://www.questbridge.org/) và xem [Học bổng và hỗ trợ tài chính](../financial-aid/#16-questbridge).
+:::
 
 ## Bước 7: Viết bài luận
 
@@ -127,7 +143,7 @@ Trên Common App, các bước cuối thường là: **rà soát → đóng phí
 | --- | --- |
 | Lớp 11, mùa thu – mùa xuân | Tìm hiểu ngành học và các trường; tìm hiểu về SAT/ACT và các bài thi tiếng Anh; tiếp tục những hoạt động có ý nghĩa; tìm hiểu chi phí và hỗ trợ tài chính |
 | Lớp 11, mùa xuân – mùa hè | Lập danh sách trường an toàn, vừa sức và mơ ước; đi thi nếu cần; tìm hiểu yêu cầu; bắt đầu nghĩ về bài luận; tìm hiểu học bổng |
-| Mùa hè trước lớp 12 | Chốt danh sách trường; tạo tài khoản Common App; bắt đầu viết bài luận cá nhân; sắp xếp danh sách hoạt động và giải thưởng; kiểm tra yêu cầu của từng trường; hỏi những người có thể viết thư giới thiệu |
+| Mùa hè trước lớp 12 | Chốt danh sách trường; tạo tài khoản Common App (và tài khoản hồ sơ UC, mở từ ngày 1 tháng 8, nếu bạn nộp vào UC); bắt đầu viết bài luận cá nhân; sắp xếp danh sách hoạt động và giải thưởng; kiểm tra yêu cầu của từng trường; hỏi những người có thể viết thư giới thiệu |
 | Lớp 12, mùa thu | Hoàn thành đơn và bài luận bổ sung; xin thư giới thiệu; nộp hồ sơ Early Action hoặc Early Decision nếu bạn chọn hình thức này; hoàn thành các yêu cầu về hỗ trợ tài chính |
 | Lớp 12, mùa đông | Nộp hồ sơ Regular Decision; kiểm tra cổng thông tin; gửi bổ sung giấy tờ còn thiếu |
 | Sau khi có kết quả | So sánh các thư mời nhập học, hỗ trợ tài chính, tổng chi phí, chương trình học và môi trường trong trường |

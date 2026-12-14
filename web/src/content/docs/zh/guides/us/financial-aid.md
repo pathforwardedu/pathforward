@@ -12,6 +12,8 @@ sources:
     url: https://cssprofile.collegeboard.org/
   - name: EducationUSA
     url: https://educationusa.state.gov/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
 ---
 
 在美国读书可能很贵，但有些大学会为国际学生提供奖学金和经济资助。
@@ -162,6 +164,17 @@ FAFSA、CSS Profile 和 IDOC 是不同的东西：
 - **大学的经济资助网站**：例如国际学生经济资助（International Student Financial Aid）、奖学金（Scholarships）、总就读费用（Cost of Attendance）、经济资助要求（Financial Aid Requirements）和国际招生（International Admissions）等页面。
 - **[EducationUSA](https://educationusa.state.gov/)**：赴美留学的费用筹措，以及面向国际学生的机会。
 - **[College Board](https://cssprofile.collegeboard.org/)**：CSS Profile、IDOC、参与的大学以及文件提交说明。
+
+## 16. QuestBridge
+
+[QuestBridge](https://www.questbridge.org/) 是一家非营利组织，帮助来自低收入家庭的优秀学生进入美国顶尖大学。面向高中生的项目有两个：
+
+- **[National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply)（高三）**：申请 QuestBridge 的合作大学，并有机会获得四年全额奖学金，可覆盖学费、食宿、书本和交通费用。匹配结果通常有约束力。
+- **[College Prep Scholars](https://www.questbridge.org/apply-to-college/programs/college-prep-scholars-program/apply)（高二）**：提供升学准备资源、暑期项目奖学金和申请指导。
+
+:::caution[竞争非常激烈，大多数国际学生不符合资格]
+**在美国以外生活并就读高中的学生不能申请。**在美国就读高中的学生（不论国籍），以及在海外读书的美国公民和永久居民可以申请。即使符合资格，录取竞争也非常激烈。如果你在美国读高中、成绩非常拔尖、家庭收入较低，可以考虑试一试。请先在官网确认资格和截止日期。
+:::
 
 ## 经济资助核对清单
 

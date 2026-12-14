@@ -10,6 +10,10 @@ keyPoints:
 sources:
   - name: Common App
     url: https://www.commonapp.org/
+  - name: University of California Admissions
+    url: https://admission.universityofcalifornia.edu/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
   - name: College Board
     url: https://www.collegeboard.org/
   - name: EducationUSA
@@ -70,11 +74,23 @@ Always check each college's official policy, because deadlines and rules differ.
 - **Honors**: a list of important academic awards or achievements.
 - **Test scores**: SAT, ACT, TOEFL, IELTS, Duolingo English Test, AP or other scores, if needed.
 
-## Step 6: Start your application
+## Step 6: Choose your application path and start
 
-Many colleges use the [Common App](https://www.commonapp.org/); some use their own systems. On the Common App you usually fill in education, family, activities, honors, testing and personal information. Each college may then add its own requirements.
+U.S. colleges do not all use the same application system. Depending on the schools on your list, you may use:
 
-**One application platform does not mean every college has the same requirements.**
+- **[Common App](https://www.commonapp.org/)**: used by more than 1,200 colleges and universities.
+- **UC application**: the University of California's own system for its nine undergraduate campuses. UC does not use the Common App. See [The UC application](../uc-application/).
+- **QuestBridge**: a separate pathway for high-achieving students from low-income families (see the note below).
+
+You can use more than one system in the same application season.
+
+On the Common App you usually fill in education, family, activities, honors, testing and personal information. Each college may then add its own requirements. **One application platform does not mean every college has the same requirements.**
+
+:::note[QuestBridge in brief]
+QuestBridge's [National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) lets eligible high school seniors from low-income families apply early to its partner colleges and be considered for a full four-year scholarship. It is **very selective**, and if you match, the result is usually **binding**.
+
+**Most international students cannot apply:** students who live and attend high school outside the United States are not eligible. It is open to students attending high school in the U.S. (whatever their citizenship) and to U.S. citizens and permanent residents studying abroad. If you study at a U.S. high school and are a top student from a low-income family, it may be worth a try. Read the rules on the [QuestBridge website](https://www.questbridge.org/), and see [Scholarships and financial aid](../financial-aid/#16-questbridge).
+:::
 
 ## Step 7: Write your essays
 
@@ -127,7 +143,7 @@ On the Common App the final steps are usually: **review → pay the application 
 | --- | --- |
 | Grade 11, fall–spring | Explore majors and colleges; learn about the SAT/ACT and English tests; continue meaningful activities; research costs and aid |
 | Grade 11, spring–summer | Build your safety, match and reach list; take tests if needed; research requirements; start thinking about essays; research scholarships |
-| Summer before grade 12 | Finalize your list; create your Common App account; start your personal statement; organize activities and honors; check each college's requirements; ask possible recommenders |
+| Summer before grade 12 | Finalize your list; create your Common App account (and your UC application account, which opens August 1, if you apply to UC); start your personal statement; organize activities and honors; check each college's requirements; ask possible recommenders |
 | Grade 12, fall | Complete applications and supplemental essays; request recommendations; submit Early Action or Early Decision if you use them; complete financial aid requirements |
 | Grade 12, winter | Submit Regular Decision applications; check portals; send missing materials |
 | After decisions | Compare offers, financial aid, total cost, programs and campus environment |

@@ -76,7 +76,7 @@ export const STAGES: Stage[] = [
   },
   {
     id: "apply", grades: [3],
-    guides: ["application-process"],
+    guides: ["application-process", "uc-application"],
     sources: [{ name: "Common App", url: "https://www.commonapp.org/" }],
     en: { when: "Grade 12 · Aug–Jan", title: "Apply",
       desc: "More than 1,200 colleges accept the Common App. You'll need a personal essay, transcripts, teacher recommendations and your test scores. Early deadlines are usually November 1 or 15, and regular deadlines are usually in January.",

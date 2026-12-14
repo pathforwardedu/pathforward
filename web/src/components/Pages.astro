@@ -5,10 +5,11 @@ import { STAGES } from "../i18n/locales";
 import { CATEGORIES } from "../data/catalog";
 import { TOOLS } from "../i18n/locales";
 import { t, href, fill, langOf, asset } from "../i18n";
+import { SOCIAL, SOCIAL_ICON, DONATE_URL, TEAM_EMAILS } from "../data/links";
 import fs from "node:fs";
 import path from "node:path";
 
-interface Props { page: "guides" | "tools" | "about" | "privacy" }
+interface Props { page: "guides" | "tools" | "about" | "privacy" | "support" }
 const { page } = Astro.props;
 const lang = langOf(Astro.locals);
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
@@ -80,6 +81,41 @@ const team = page === "about" ? fill(BLOCKS.team, lang).replace(/<div class="ava
     </>
   )}
 
+  {page === "support" && (
+    <section class="band pg-band">
+      <div class="wrap">
+        <header class="pg-top"><h1 id="_top">{t(lang, "sp.title")}</h1><p class="lead">{t(lang, "sp.lead")}</p></header>
+        <div class="sp-grid">
+          <div class="sp-card donate">
+            <h2>{t(lang, "sp.donateT")}</h2>
+            <p>{t(lang, "sp.donateB")}</p>
+            {DONATE_URL
+              ? <a class="btn btn-primary" href={DONATE_URL} target="_blank" rel="noopener">{t(lang, "sp.donateBtn")}<Fragment set:html={arrow} /></a>
+              : <p class="sp-soon">{t(lang, "sp.donateSoon")}</p>}
+          </div>
+          <div class="sp-card">
+            <h2>{t(lang, "sp.sponsorT")}</h2>
+            <p>{t(lang, "sp.sponsorB")}</p>
+            <a class="btn btn-ghost" href={`mailto:${TEAM_EMAILS.join(",")}?subject=PathForward%20sponsorship`}>{t(lang, "sp.sponsorBtn")}<Fragment set:html={arrow} /></a>
+          </div>
+          <div class="sp-card promise">
+            <h2>{t(lang, "sp.ruleT")}</h2>
+            <ul>{[1, 2, 3].map(n => <li>{t(lang, `sp.rule${n}`)}</li>)}</ul>
+          </div>
+          <div class="sp-card">
+            <h2>{t(lang, "sp.followT")}</h2>
+            <p>{t(lang, "sp.followB")}</p>
+            <ul class="sp-social">
+              {SOCIAL.map(s => <li>{s.url
+                ? <a href={s.url} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={SOCIAL_ICON[s.id]} />{t(lang, `so.${s.id}`)}</a>
+                : <span class="off"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={SOCIAL_ICON[s.id]} />{t(lang, `so.${s.id}`)}<small>{t(lang, "so.soon")}</small></span>}</li>)}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
   {page === "privacy" && (
     <section class="band pg-band">
       <div class="wrap pg-narrow">
@@ -131,6 +167,22 @@ const team = page === "about" ? fill(BLOCKS.team, lang).replace(/<div class="ava
   .pg-tool.soon .go { color: var(--muted); }
   @media (max-width: 960px) { .pg-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 620px) { .pg-tools { grid-template-columns: minmax(0, 1fr); } }
+  .sp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .sp-card { display: grid; align-content: start; gap: 10px; padding: 26px; border-radius: var(--radius); background: var(--surface); box-shadow: var(--clay); }
+  .sp-card.donate { background: #FDF0F6; box-shadow: 0 0 0 1px #F9D3E6; }
+  .sp-card.promise { background: #EFFCF1; box-shadow: 0 0 0 1px #BFE9C8; }
+  .sp-card h2 { margin: 0; font-size: 1.2rem; letter-spacing: -.01em; }
+  .sp-card p { margin: 0; color: var(--muted); }
+  .sp-card ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 6px; }
+  .sp-card .btn { justify-self: start; margin-top: 6px; display: inline-flex; align-items: center; gap: 6px; }
+  .sp-card .btn :global(svg) { width: 16px; height: 16px; }
+  .sp-soon { padding: 12px 14px; border-radius: 14px; background: #FFFFFF; color: var(--fg) !important; font-size: .95rem; }
+  .sp-social { list-style: none; padding: 0 !important; display: flex !important; flex-wrap: wrap; gap: 8px !important; }
+  .sp-social a, .sp-social .off { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #FFFFFF; box-shadow: inset 0 0 0 1px var(--line); color: var(--fg); text-decoration: none; font-weight: 600; font-size: .92rem; }
+  .sp-social .off { color: var(--muted); }
+  .sp-social svg { width: 18px; height: 18px; }
+  .sp-social small { font-size: .72rem; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: var(--surface-2, #F1F6F7); }
+  @media (max-width: 760px) { .sp-grid { grid-template-columns: minmax(0, 1fr); } }
   .pg-how { margin-top: clamp(52px, 6vw, 76px); }
   .pg-h2 { font-size: clamp(1.35rem, 2.2vw, 1.7rem); margin: 0 0 20px; }
   .pg-narrow { max-width: 760px; }

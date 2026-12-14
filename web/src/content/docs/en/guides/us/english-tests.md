@@ -46,14 +46,16 @@ Universities may set different minimum scores. Some accept all three tests, othe
 
 **Where to take it**
 
-- **Vietnam**: [British Council](https://www.britishcouncil.vn/) · [IDP Education](https://ielts.idp.com/)
-- **China**: [IELTS China](https://www.chinaielts.org/) · [NEEA (IELTS)](https://ielts.neea.edu.cn/)
+- **Vietnam**: [British Council](https://takeielts.britishcouncil.org/book-ielts-test) · [IDP Education](https://bxsearch.ielts.idp.com/wizard)
+- **China**: [IELTS test centers in China](https://ielts.org/test-centres?country=chn) · [NEEA (IELTS)](https://ielts.neea.cn/)
 - **Other countries**: [Find an IELTS test center](https://ielts.org/test-centres) · [IELTS Online](https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts) (at home, only in some countries)
 
 **Free preparation**
 
 - [IELTS official preparation](https://ielts.org/take-a-test/preparation-resources)
-- [British Council practice tests](https://takeielts.britishcouncil.org/)
+- [British Council practice tests](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic)
+- [IELTS Ready (British Council): free preparation](https://takeielts.britishcouncil.org/prepare/ielts-ready)
+- [IELTS Academic test format](https://ielts.org/take-a-test/test-types/ielts-academic-test)
 
 ## TOEFL iBT
 
@@ -66,14 +68,17 @@ Universities may set different minimum scores. Some accept all three tests, othe
 
 **Where to take it**
 
-- **Vietnam**: [ETS: TOEFL registration](https://www.ets.org/toefl.html) · [IIG Vietnam](https://iigvietnam.com/), an authorized test provider
-- **China**: [ETS: TOEFL](https://www.ets.org/toefl.html) · [NEEA (TOEFL)](https://toefl.neea.cn/)
+- **Vietnam**: [ETS: TOEFL registration](https://www.ets.org/toefl/test-takers/ibt/register.html) · [IIG Vietnam](https://www.iigvietnam.edu.vn/en/bai-thi/toefl-ibt-test), an authorized test provider
+- **China**: [ETS: TOEFL China](https://www.cn.ets.org/toefl.cn.html) · [NEEA (TOEFL)](https://toefl.neea.cn/)
 - **Other countries**: [Find a TOEFL test center and register](https://www.ets.org/toefl/test-takers/ibt/register.html)
-- **Online**: TOEFL iBT Home Edition, through [ETS](https://www.ets.org/toefl.html)
+- **Online**: [TOEFL iBT Home Edition](https://www.ets.org/toefl/test-takers/ibt/about/testing-options/at-home.html), taken at home
 
 **Free preparation**
 
-- [ETS: official TOEFL preparation](https://www.ets.org/toefl.html), including a free practice test and a three-month study plan
+- [ETS: official TOEFL preparation](https://www.ets.org/toefl/test-takers/ibt/prepare.html)
+- [TOEFL TestReady: free practice test](https://goglobal.ets.org/try-the-toefl-test-for-free)
+- [ETS: three-month TOEFL study plan](https://www.ets.org/toefl/blog/the-ultimate-3-month-study-plan-for-the-toefl-ibt-test-2026.html)
+- [TOEFL iBT: official test content](https://www.ets.org/toefl/test-takers/ibt/about/content.html)
 
 ## Duolingo English Test
 
@@ -94,7 +99,7 @@ Universities may set different minimum scores. Some accept all three tests, othe
 - A reliable internet connection
 - A quiet, private, well-lit room
 
-**Free preparation**: sample questions and a free practice test on the [official site](https://englishtest.duolingo.com/).
+**Free preparation**: a [free practice test](https://englishtest.duolingo.com/practice) (you need a free account) and sample questions on the [official site](https://englishtest.duolingo.com/).
 
 ---
 

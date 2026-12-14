@@ -41,15 +41,16 @@ sources:
 
 **官方报名与信息**
 
-- [College Board：SAT](https://satsuite.collegeboard.org/sat)，可在这里报名和查找考场
-- **越南**：[IIG Vietnam](https://iigvietnam.com/)，SAT 官方信息提供机构
-- **中国**：[College Board：SAT 报名](https://satsuite.collegeboard.org/sat)，包括针对国际考生的规定。中国大陆的 SAT 考试机会有限，部分考点可能对考生资格有限制。学生可以考虑去香港或澳门参加考试。
+- [College Board：SAT 报名](https://satsuite.collegeboard.org/sat/registration) · [SAT 考场查询](https://satsuite.collegeboard.org/sat/test-center-search)
+- **越南**：[IIG Vietnam：SAT](https://iigvietnam.com/en/bai-thi/bai-thi-sat)，SAT 官方信息提供机构
+- **中国**：[College Board：国际考生政策](https://satsuite.collegeboard.org/sat/registration/international-testing/policies)，即针对美国以外考生的规定。中国大陆的 SAT 考试机会有限，部分考点可能对考生资格有限制。学生可以考虑去香港或澳门参加考试。
 
 **免费备考资源**
 
-- [Khan Academy：Digital SAT](https://www.khanacademy.org/digital-sat)
+- [Khan Academy：Digital SAT](https://www.khanacademy.org/test-prep/digital-sat)
 - [College Board：学生题库（Student Question Bank）](https://satsuite.collegeboard.org/practice/student-question-bank)
-- [Bluebook 模拟考试](https://bluebook.collegeboard.org/)
+- [Bluebook 模拟考试](https://bluebook.collegeboard.org/students/practice)
+- [College Board：SAT 练习与备考](https://satsuite.collegeboard.org/practice)
 
 SAT 可以考不止一次。有些大学接受 **superscore（超级分数）**，也就是把你在不同考试日期中各部分的最高分组合在一起。
 
@@ -65,12 +66,15 @@ SAT 可以考不止一次。有些大学接受 **superscore（超级分数）**�
 
 **官方报名与信息**
 
-- [ACT](https://www.act.org/) 和 [MyACT 报名](https://my.act.org/)，中国和越南考生均适用
-- 国际考生的报名、考点和联系方式，请查看 ACT 官网。
+- [ACT International](https://global.act.org/)（ACT 国际官网）· [MyACT 报名](https://my.act.org/)
+- **越南**：[EMG Education：ACT 考试信息](https://emg.vn/en/act-test)，在 MyACT 报名。
+- **中国**：在 MyACT 报名。另见[国际考生报名常见问题](https://global.act.org/content/global/en/products-and-services/the-act-non-us/registration/questions-about-registering-for-the-act-test-international.html)和 [ACT 国际联系方式](https://global.act.org/content/global/en/contact.html)。
 
 **免费备考资源**
 
 - [ACT：免费模拟考试与备考资料](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html)
+- [ACT：官方样题](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep/act-online-test-sample-questions.html)
+- [ACT：官方备考资源](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html)
 
 ## 大学先修课程（AP）
 
@@ -92,7 +96,7 @@ AP 科目很多。选择与你的意向专业和兴趣相关的科目，可以�
 
 **官方信息**
 
-- [AP Students（College Board）](https://apstudents.collegeboard.org/)：课程、科目和考试日程
+- [AP Students（College Board）](https://apstudents.collegeboard.org/) · [AP 课程与科目](https://apstudents.collegeboard.org/courses) · [AP 考试日程](https://apstudents.collegeboard.org/calendar)
 - [AP 学分政策查询](https://apstudents.collegeboard.org/getting-credit-placement/search-policies)：查看某所大学如何使用 AP 成绩
 
 ---

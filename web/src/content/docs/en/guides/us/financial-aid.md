@@ -12,6 +12,8 @@ sources:
     url: https://cssprofile.collegeboard.org/
   - name: EducationUSA
     url: https://educationusa.state.gov/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
 ---
 
 Studying in the United States can be expensive, but some universities give scholarships and financial aid to international students.
@@ -162,6 +164,17 @@ Always start with official sources:
 - **The university's financial aid website**: pages such as International Student Financial Aid, Scholarships, Cost of Attendance, Financial Aid Requirements and International Admissions.
 - **[EducationUSA](https://educationusa.state.gov/)**: financing U.S. study and opportunities for international students.
 - **[College Board](https://cssprofile.collegeboard.org/)**: CSS Profile, IDOC, participating universities and document instructions.
+
+## 16. QuestBridge
+
+[QuestBridge](https://www.questbridge.org/) is a nonprofit that connects high-achieving students from low-income families with leading U.S. colleges. Two programs are open to high school students:
+
+- **[National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) (grade 12)**: apply to QuestBridge's college partners and be considered for a full four-year scholarship that can cover tuition, housing and food, books and travel. A match is usually binding.
+- **[College Prep Scholars](https://www.questbridge.org/apply-to-college/programs/college-prep-scholars-program/apply) (grade 11)**: college preparation resources, summer program scholarships and application support.
+
+:::caution[Very selective, and most international students are not eligible]
+Students who **live and attend high school outside the United States cannot apply**. Students attending high school in the U.S. (whatever their citizenship) and U.S. citizens and permanent residents studying abroad can. Even for eligible students, admission is very competitive. If you study at a U.S. high school and are a top student from a low-income family, it may be worth a try. Check eligibility and deadlines on the official website first.
+:::
 
 ## Financial aid checklist
 

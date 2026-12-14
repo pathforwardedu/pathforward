@@ -3,6 +3,7 @@
 // a five-language picker and the mentor button. On narrow screens everything moves into one menu.
 import Search from "@astrojs/starlight/components/Search.astro";
 import { CATEGORIES } from "../../data/catalog";
+import { SOCIAL, SOCIAL_ICON } from "../../data/links";
 import { t, href, langOf, LANGS, LANG_NAME, HTML_LANG } from "../../i18n";
 
 const lang = langOf(Astro.locals);
@@ -26,6 +27,9 @@ const ICON: Record<string, string> = {
   visa: '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/>'
 };
 const TONE: Record<string, string> = { understand: "blue", tests: "mint", opportunities: "cream", apply: "pink", costs: "mint", visa: "blue" };
+// social profiles: live links once their address is filled in src/data/links.ts, "coming soon" until then
+const socials = SOCIAL.map(s => ({ ...s, name: t(lang, `so.${s.id}`), icon: SOCIAL_ICON[s.id] }));
+const ext = '<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
 ---
 
@@ -61,6 +65,23 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
   <div class="pfh-search"><Search /></div>
 
   <div class="pfh-end">
+    <div class="pfh-social">
+      <button type="button" class="pfh-social-btn" aria-expanded="false" aria-controls="pfh-socials" aria-label={t(lang, "so.btn")} title={t(lang, "so.btn")}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5z"/><path d="M12 15.2s-3.4-2-3.4-4.3a1.9 1.9 0 0 1 3.4-1.2 1.9 1.9 0 0 1 3.4 1.2c0 2.3-3.4 4.3-3.4 4.3z" fill="currentColor" stroke="none"/></svg>
+      </button>
+      <div class="pfh-pop pfh-socials" id="pfh-socials" data-open="false">
+        <p class="pfh-socials-h">{t(lang, "so.title")}</p>
+        <ul>
+          {socials.map(s => (
+            <li>{s.url
+              ? <a href={s.url} target="_blank" rel="noopener"><span class={`si ${s.id}`}><svg viewBox="0 0 24 24" aria-hidden="true" set:html={s.icon} /></span><b>{s.name}</b><Fragment set:html={ext} /></a>
+              : <span class="off" aria-disabled="true"><span class={`si ${s.id}`}><svg viewBox="0 0 24 24" aria-hidden="true" set:html={s.icon} /></span><b>{s.name}</b><small>{t(lang, "so.soon")}</small></span>}
+            </li>
+          ))}
+        </ul>
+        <a class="pfh-socials-sup" href={href(lang, "support/")}>{t(lang, "sp.nav")}<Fragment set:html={arrow} /></a>
+      </div>
+    </div>
     <div class="pfh-lang">
       <button type="button" class="pfh-lang-btn" aria-expanded="false" aria-controls="pfh-langs" aria-label={t(lang, "n.lang")}>
         <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
@@ -94,6 +115,13 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       <li><a href={href(lang, "tools/")}>{t(lang, "n.tools")}</a></li>
       <li><a href={href(lang, "about/")}>{t(lang, "n.about")}</a></li>
       <li><a href={href(lang, "ask/")}>{t(lang, "n.ask")}</a></li>
+      <li><a href={href(lang, "support/")}>{t(lang, "sp.nav")}</a></li>
+    </ul>
+    <p class="pfh-menu-h">{t(lang, "so.title")}</p>
+    <ul class="pfh-menu-social">
+      {socials.map(s => <li>{s.url
+        ? <a href={s.url} target="_blank" rel="noopener"><span class={`si ${s.id}`}><svg viewBox="0 0 24 24" aria-hidden="true" set:html={s.icon} /></span>{s.name}</a>
+        : <span class="off" aria-disabled="true"><span class={`si ${s.id}`}><svg viewBox="0 0 24 24" aria-hidden="true" set:html={s.icon} /></span>{s.name}<small>{t(lang, "so.soon")}</small></span>}</li>)}
     </ul>
     <p class="pfh-menu-h">{t(lang, "n.guides")}</p>
     {CATEGORIES.map(c => (
@@ -131,6 +159,7 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
   }
   wire(".pfh-dd-btn", "pfh-guides");
   wire(".pfh-lang-btn", "pfh-langs");
+  wire(".pfh-social-btn", "pfh-socials");
   wire(".pfh-menu-btn", "pfh-menu");
   document.addEventListener("click", e => panels.forEach(p => { if (p.el.dataset.open === "true" && !p.el.contains(e.target as Node)) setOpen(p, false); }));
   document.addEventListener("keydown", e => {
@@ -311,6 +340,36 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
   .pfh-langs small { grid-row: 2; color: #5D6870; font-size: .76rem; }
   .pfh-langs svg { grid-row: 1 / span 2; grid-column: 2; align-self: center; width: 18px; height: 18px; color: #3F8AA3; }
 
+  /* follow-us menu: one round icon button, a small list of profiles */
+  .pfh-social { position: relative; }
+  .pfh-social-btn { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; border: 0; background: #FFFFFF; box-shadow: inset 0 0 0 1px #E1EBED; color: #C2417F; cursor: pointer; transition: box-shadow .2s, background .2s, transform .3s var(--spring); }
+  .pfh-social-btn:hover, .pfh-social-btn[aria-expanded="true"] { background: #FDF0F6; box-shadow: inset 0 0 0 1px #F9B2D7; }
+  .pfh-social-btn:hover svg { transform: scale(1.08) rotate(-6deg); }
+  .pfh-social-btn svg { width: 20px; height: 20px; transition: transform .4s var(--spring); }
+  .pfh-social-btn:focus-visible { outline: 2px solid #1D1A26; outline-offset: 2px; }
+  .pfh-socials { right: 0; left: auto; transform-origin: top right; width: 16.5rem; padding: 10px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(27,30,41,.06), 0 30px 60px -28px rgba(35,80,100,.45); }
+  .pfh-socials-h { margin: 4px 10px 8px; font-size: .76rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #5D6870; }
+  .pfh-socials ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .pfh-socials li > a, .pfh-socials li > .off { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 13px; color: #1B1E29; text-decoration: none; }
+  .pfh-socials li > a:hover { background: #F3F8F8; }
+  .pfh-socials b { flex: 1; font-weight: 600; font-size: .93rem; }
+  .pfh-socials .off { cursor: default; }
+  .pfh-socials .off b { color: #5D6870; }
+  .pfh-socials small, .pfh-menu-social small { padding: 2px 8px; border-radius: 999px; background: #F1F6F7; color: #5D6870; font-size: .72rem; font-weight: 600; white-space: nowrap; }
+  .pfh-socials :global(.ext) { width: 15px; height: 15px; color: #5D6870; }
+  .pfh-socials-sup { display: flex; align-items: center; gap: 6px; margin: 8px 4px 2px; padding: 10px 6px 2px; border-top: 1px solid #E1EBED; color: #1B1E29; font-weight: 650; font-size: .88rem; text-decoration: none; }
+  .pfh-socials-sup :global(svg) { width: 15px; height: 15px; transition: transform .25s var(--spring); }
+  .pfh-socials-sup:hover :global(svg) { transform: translateX(3px); }
+  .si { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 10px; flex-shrink: 0; }
+  .si svg { width: 19px; height: 19px; }
+  .si.xhs { background: #FDE8EA; color: #E5222D; }
+  .si.instagram { background: #FBE7F1; color: #C2417F; }
+  .si.facebook { background: #E6EEFC; color: #1877F2; }
+  .pfh-menu-social { grid-template-columns: 1fr !important; gap: 6px !important; }
+  .pfh-menu-social a, .pfh-menu-social .off { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 14px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #E1EBED; color: #1B1E29; text-decoration: none; font-weight: 600; }
+  .pfh-menu-social small { margin-left: auto; }
+  .pfh-menu-social .off { color: #5D6870; }
+
   /* mentor button with a light sweep and a nudging arrow */
   .pfh-cta { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 16px 0 18px; border-radius: 999px; background: #1D1A26; color: #FFFFFF; font-size: .9rem; font-weight: 650; text-decoration: none; white-space: nowrap; box-shadow: 0 10px 22px -14px rgba(27,30,41,.7); transition: transform .3s var(--spring), box-shadow .3s; }
   .pfh-cta::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 50%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent); transform: skewX(-18deg); transition: left .6s ease; }
@@ -351,7 +410,7 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     .pfh-cta .short { display: inline; }
   }
   @media (max-width: 62rem) {
-    .pfh-nav, .pfh-lang { display: none; }
+    .pfh-nav, .pfh-lang, .pfh-social { display: none; }
     .pfh-menu-btn { display: grid; }
   }
   @media (max-width: 34rem) {

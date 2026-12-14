@@ -10,6 +10,10 @@ keyPoints:
 sources:
   - name: Common App
     url: https://www.commonapp.org/
+  - name: University of California Admissions
+    url: https://admission.universityofcalifornia.edu/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
   - name: College Board
     url: https://www.collegeboard.org/
   - name: EducationUSA
@@ -70,11 +74,23 @@ sources:
 - **수상 경력**: 중요한 학업 관련 수상이나 성취 목록.
 - **시험 점수**: 필요한 경우 SAT, ACT, TOEFL, IELTS, Duolingo English Test, AP 등의 점수.
 
-## 6단계: 지원서 작성 시작하기
+## 6단계: 지원 경로를 정하고 시작하기
 
-많은 대학이 [Common App](https://www.commonapp.org/)을 사용하고, 자체 시스템을 쓰는 대학도 있습니다. Common App에서는 보통 학력, 가족, 활동, 수상 경력, 시험, 인적 사항을 입력합니다. 그다음 각 대학이 자체 요건을 추가할 수 있습니다.
+미국 대학이 모두 같은 지원 시스템을 쓰는 것은 아닙니다. 지원 목록에 있는 학교에 따라 다음 시스템을 사용할 수 있습니다.
 
-**지원 플랫폼이 같다고 해서 모든 대학의 요건이 같은 것은 아닙니다.**
+- **[Common App](https://www.commonapp.org/)**: 1,200개가 넘는 대학이 사용합니다.
+- **UC 지원서**: 캘리포니아 대학교(University of California)가 9개 학부 캠퍼스를 위해 운영하는 자체 시스템입니다. UC는 Common App을 사용하지 않습니다. [캘리포니아 대학교(UC) 지원](../uc-application/)을 참고하세요.
+- **QuestBridge**: 학업 성취가 뛰어난 저소득 가정 학생을 위한 별도의 지원 경로입니다(아래 안내 참고).
+
+같은 지원 시즌에 두 가지 이상의 시스템을 함께 사용할 수 있습니다.
+
+Common App에서는 보통 학력, 가족, 활동, 수상 경력, 시험, 인적 사항을 입력합니다. 그다음 각 대학이 자체 요건을 추가할 수 있습니다. **지원 플랫폼이 같다고 해서 모든 대학의 요건이 같은 것은 아닙니다.**
+
+:::note[QuestBridge 한눈에 보기]
+QuestBridge의 [National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply)를 이용하면, 자격을 갖춘 저소득 가정의 고등학교 최종 학년(12학년) 학생이 파트너 대학에 조기 지원하고 4년 전액 장학금 대상으로 심사받을 수 있습니다. 선발이 **매우 까다로우며**, 매칭되면 그 결과는 보통 **구속력이 있습니다**.
+
+**대부분의 유학생은 지원할 수 없습니다.** 미국 밖에 거주하며 미국 밖에서 고등학교에 다니는 학생은 지원 자격이 없습니다. 미국에서 고등학교에 다니는 학생(국적과 관계없이)과 해외에서 공부하는 미국 시민권자 및 영주권자는 지원할 수 있습니다. 미국 고등학교에 다니고 있고 저소득 가정의 최상위권 학생이라면 도전해 볼 만할 수도 있습니다. [QuestBridge 웹사이트](https://www.questbridge.org/)에서 규정을 읽어 보고, [장학금과 재정 지원](../financial-aid/#16-questbridge)도 참고하세요.
+:::
 
 ## 7단계: 에세이 쓰기
 
@@ -129,7 +145,7 @@ Common App에서 마지막 단계는 보통 **검토 → 필요하면 지원비 
 | --- | --- |
 | 고2 가을~고3 봄 | 전공과 대학 탐색하기, SAT/ACT와 영어 시험 알아보기, 의미 있는 활동 이어 가기, 비용과 재정 지원 조사하기 |
 | 고3 봄~여름 | 안정·적정·상향 지원 목록 만들기, 필요하면 시험 보기, 요건 조사하기, 에세이 구상 시작하기, 장학금 조사하기 |
-| 고3 여름방학 | 목록 확정하기, Common App 계정 만들기, 자기소개 에세이 쓰기 시작하기, 활동과 수상 경력 정리하기, 대학별 요건 확인하기, 추천서를 부탁할 만한 분께 요청하기 |
+| 고3 여름방학 | 목록 확정하기, Common App 계정 만들기(UC에 지원한다면 8월 1일에 열리는 UC 지원서 계정도 만들기), 자기소개 에세이 쓰기 시작하기, 활동과 수상 경력 정리하기, 대학별 요건 확인하기, 추천서를 부탁할 만한 분께 요청하기 |
 | 고3 가을 | 지원서와 추가 에세이 완성하기, 추천서 요청하기, Early Action이나 Early Decision을 활용한다면 지원서 제출하기, 재정 지원 요건 마치기 |
 | 고3 겨울 | Regular Decision 지원서 제출하기, 포털 확인하기, 빠진 서류 보내기 |
 | 결과 발표 후 | 합격한 대학, 재정 지원, 총비용, 프로그램, 캠퍼스 환경 비교하기 |

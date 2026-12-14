@@ -12,6 +12,8 @@ sources:
     url: https://cssprofile.collegeboard.org/
   - name: EducationUSA
     url: https://educationusa.state.gov/
+  - name: QuestBridge
+    url: https://www.questbridge.org/
 ---
 
 アメリカ留学には多くの費用がかかることがありますが、留学生に奨学金や経済支援（ファイナンシャルエイド）を提供している大学もあります。
@@ -162,6 +164,17 @@ FAFSA、CSS Profile、IDOCはそれぞれ別のものです。
 - **大学の経済支援のウェブサイト**：International Student Financial Aid、Scholarships、Cost of Attendance、Financial Aid Requirements、International Admissionsなどのページ。
 - **[EducationUSA](https://educationusa.state.gov/)**：アメリカ留学の資金計画と、留学生向けの機会について。
 - **[College Board](https://cssprofile.collegeboard.org/)**：CSS Profile、IDOC、参加している大学、書類の提出方法について。
+
+## 16. QuestBridge
+
+[QuestBridge](https://www.questbridge.org/)は、低所得家庭の成績優秀な学生と、アメリカの有力大学を結びつける非営利団体です。高校生が参加できるプログラムは2つあります。
+
+- **[National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply)（12年生）**：QuestBridgeの提携大学に出願し、授業料、住居費と食費、教科書代、交通費をカバーしうる4年間の全額奨学金の選考を受けられます。マッチした場合、通常は拘束力があります。
+- **[College Prep Scholars](https://www.questbridge.org/apply-to-college/programs/college-prep-scholars-program/apply)（11年生）**：大学進学の準備に役立つ情報、サマープログラムの奨学金、出願のサポートを受けられます。
+
+:::caution[選考は非常に厳しく、ほとんどの留学生は対象外です]
+**アメリカ国外に住み、国外の高校に通っている生徒は出願できません**。アメリカの高校に通う生徒（国籍は問いません）と、海外で学んでいるアメリカ市民および永住者は出願できます。資格を満たす生徒にとっても、選考は非常に競争が激しいものです。アメリカの高校で学んでいて、低所得家庭の成績トップクラスの生徒であれば、挑戦してみる価値があるかもしれません。まずは公式ウェブサイトで出願資格と締め切りを確認しましょう。
+:::
 
 ## 経済支援のチェックリスト
 

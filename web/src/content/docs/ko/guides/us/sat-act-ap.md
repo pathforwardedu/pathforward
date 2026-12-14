@@ -41,15 +41,16 @@ sources:
 
 **공식 등록 및 정보**
 
-- [College Board: SAT](https://satsuite.collegeboard.org/sat): 등록과 시험장 검색 가능
-- **베트남**: [IIG Vietnam](https://iigvietnam.com/), SAT 공식 정보 제공 기관
-- **중국**: [College Board: SAT 등록](https://satsuite.collegeboard.org/sat), 해외 응시자 규정 포함. 중국 본토에서는 SAT 응시가 제한적이며, 일부 시험장에는 응시 자격 제한이 있을 수 있습니다. 홍콩이나 마카오에서 응시하는 방법도 고려해 볼 수 있습니다.
+- [College Board: SAT 등록](https://satsuite.collegeboard.org/sat/registration) · [SAT 시험장 검색](https://satsuite.collegeboard.org/sat/test-center-search)
+- **베트남**: [IIG Vietnam: SAT](https://iigvietnam.com/en/bai-thi/bai-thi-sat), SAT 공식 정보 제공 기관
+- **중국**: [College Board: 해외 응시 규정](https://satsuite.collegeboard.org/sat/registration/international-testing/policies), 미국 밖 응시자에게 적용. 중국 본토에서는 SAT 응시가 제한적이며, 일부 시험장에는 응시 자격 제한이 있을 수 있습니다. 홍콩이나 마카오에서 응시하는 방법도 고려해 볼 수 있습니다.
 
 **무료 준비 자료**
 
-- [Khan Academy: Digital SAT](https://www.khanacademy.org/digital-sat)
+- [Khan Academy: Digital SAT](https://www.khanacademy.org/test-prep/digital-sat)
 - [College Board: Student Question Bank](https://satsuite.collegeboard.org/practice/student-question-bank)
-- [Bluebook 모의고사](https://bluebook.collegeboard.org/)
+- [Bluebook 모의고사](https://bluebook.collegeboard.org/students/practice)
+- [College Board: SAT 연습과 준비](https://satsuite.collegeboard.org/practice)
 
 SAT는 여러 번 응시할 수 있습니다. 일부 대학은 서로 다른 응시일의 영역별 최고 점수를 합친 **슈퍼스코어**(superscore)를 인정합니다.
 
@@ -65,12 +66,15 @@ SAT는 여러 번 응시할 수 있습니다. 일부 대학은 서로 다른 응
 
 **공식 등록 및 정보**
 
-- [ACT](https://www.act.org/)와 [MyACT 등록](https://my.act.org/): 중국과 베트남 모두 해당
-- 해외 등록, 시험장, 연락처 정보는 ACT 웹사이트에서 확인하세요.
+- [ACT International](https://global.act.org/) · [MyACT 등록](https://my.act.org/)
+- **베트남**: [EMG Education: ACT 시험 정보](https://emg.vn/en/act-test). 등록은 MyACT에서 합니다.
+- **중국**: MyACT에서 등록합니다. [해외 등록 FAQ](https://global.act.org/content/global/en/products-and-services/the-act-non-us/registration/questions-about-registering-for-the-act-test-international.html)와 [ACT 해외 문의처](https://global.act.org/content/global/en/contact.html)도 참고하세요.
 
 **무료 준비 자료**
 
 - [ACT: 무료 모의고사와 준비 자료](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html)
+- [ACT: 공식 예시 문제](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep/act-online-test-sample-questions.html)
+- [ACT: 공식 준비 자료](https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html)
 
 ## Advanced Placement(AP)
 
@@ -92,7 +96,7 @@ AP 과목은 종류가 많습니다. 희망 전공과 관심사에 맞는 과목
 
 **공식 정보**
 
-- [AP Students (College Board)](https://apstudents.collegeboard.org/): 과정, 과목, 시험 일정
+- [AP Students (College Board)](https://apstudents.collegeboard.org/) · [AP 과정과 과목](https://apstudents.collegeboard.org/courses) · [AP 시험 일정](https://apstudents.collegeboard.org/calendar)
 - [AP 학점 인정 정책 검색](https://apstudents.collegeboard.org/getting-credit-placement/search-policies): 대학이 AP 점수를 어떻게 활용하는지 확인
 
 ---

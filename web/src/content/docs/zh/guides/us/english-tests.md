@@ -46,14 +46,16 @@ sources:
 
 **考试地点**
 
-- **越南**：[British Council](https://www.britishcouncil.vn/)（英国文化协会）· [IDP Education](https://ielts.idp.com/)
-- **中国**：[IELTS China](https://www.chinaielts.org/) · [NEEA（IELTS）](https://ielts.neea.edu.cn/)（教育部教育考试院）
+- **越南**：[British Council](https://takeielts.britishcouncil.org/book-ielts-test)（英国文化协会）· [IDP Education](https://bxsearch.ielts.idp.com/wizard)
+- **中国**：[中国 IELTS 考点](https://ielts.org/test-centres?country=chn) · [NEEA（IELTS）](https://ielts.neea.cn/)（教育部教育考试院）
 - **其他国家**：[查找 IELTS 考点](https://ielts.org/test-centres) · [IELTS Online](https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts)（居家考试，仅部分国家提供）
 
 **免费备考资源**
 
 - [IELTS 官方备考资源](https://ielts.org/take-a-test/preparation-resources)
-- [British Council 模拟考试](https://takeielts.britishcouncil.org/)
+- [British Council 模拟考试](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic)
+- [IELTS Ready（British Council）：免费备考](https://takeielts.britishcouncil.org/prepare/ielts-ready)
+- [IELTS Academic 考试形式](https://ielts.org/take-a-test/test-types/ielts-academic-test)
 
 ## TOEFL iBT
 
@@ -66,14 +68,17 @@ sources:
 
 **考试地点**
 
-- **越南**：[ETS：TOEFL 报名](https://www.ets.org/toefl.html) · [IIG Vietnam](https://iigvietnam.com/)，授权考试服务机构
-- **中国**：[ETS：TOEFL](https://www.ets.org/toefl.html) · [NEEA（TOEFL）](https://toefl.neea.cn/)
+- **越南**：[ETS：TOEFL 报名](https://www.ets.org/toefl/test-takers/ibt/register.html) · [IIG Vietnam](https://www.iigvietnam.edu.vn/en/bai-thi/toefl-ibt-test)，授权考试服务机构
+- **中国**：[ETS：TOEFL 中国](https://www.cn.ets.org/toefl.cn.html) · [NEEA（TOEFL）](https://toefl.neea.cn/)
 - **其他国家**：[查找 TOEFL 考点并报名](https://www.ets.org/toefl/test-takers/ibt/register.html)
-- **在线**：TOEFL iBT Home Edition（居家版），通过 [ETS](https://www.ets.org/toefl.html) 参加
+- **在线**：[TOEFL iBT Home Edition](https://www.ets.org/toefl/test-takers/ibt/about/testing-options/at-home.html)（居家版）
 
 **免费备考资源**
 
-- [ETS：TOEFL 官方备考资源](https://www.ets.org/toefl.html)，包括一套免费模拟考试和一份三个月学习计划
+- [ETS：TOEFL 官方备考资源](https://www.ets.org/toefl/test-takers/ibt/prepare.html)
+- [TOEFL TestReady：免费模拟考试](https://goglobal.ets.org/try-the-toefl-test-for-free)
+- [ETS：三个月 TOEFL 学习计划](https://www.ets.org/toefl/blog/the-ultimate-3-month-study-plan-for-the-toefl-ibt-test-2026.html)
+- [TOEFL iBT：官方考试内容](https://www.ets.org/toefl/test-takers/ibt/about/content.html)
 
 ## Duolingo English Test
 
@@ -94,7 +99,7 @@ sources:
 - 稳定可靠的网络连接
 - 一个安静、私密、光线充足的房间
 
-**免费备考资源**：[官方网站](https://englishtest.duolingo.com/)上提供样题和一套免费模拟考试。
+**免费备考资源**：[免费模拟考试](https://englishtest.duolingo.com/practice)（需注册免费账号），[官方网站](https://englishtest.duolingo.com/)上还有样题。
 
 ---
 
