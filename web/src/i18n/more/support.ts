@@ -2,7 +2,7 @@
 export default {
   en: {
     "so.btn": "Follow us", "so.title": "Follow PathForward", "so.soon": "Coming soon",
-    "so.xhs": "Xiaohongshu (RED)", "so.instagram": "Instagram", "so.facebook": "Facebook",
+    "so.xhs": "RedNote", "so.instagram": "Instagram", "so.facebook": "Facebook",
     "sp.nav": "Support us", "sp.page": "Support us",
     "sp.title": "Support PathForward",
     "sp.lead": "Everything on PathForward is free, and it will stay free. Small donations help us pay for running the website, such as the pathforwardedu.com domain.",
@@ -42,7 +42,7 @@ export default {
   },
   vi: {
     "so.btn": "Theo dõi", "so.title": "Theo dõi PathForward", "so.soon": "Sắp ra mắt",
-    "so.xhs": "Xiaohongshu (RED)", "so.instagram": "Instagram", "so.facebook": "Facebook",
+    "so.xhs": "RedNote", "so.instagram": "Instagram", "so.facebook": "Facebook",
     "sp.nav": "Ủng hộ chúng tôi", "sp.page": "Ủng hộ chúng tôi",
     "sp.title": "Ủng hộ PathForward",
     "sp.lead": "Mọi thứ trên PathForward đều miễn phí và sẽ luôn miễn phí. Những khoản ủng hộ nhỏ giúp chúng tôi trả chi phí duy trì trang web, như tên miền pathforwardedu.com.",
@@ -62,7 +62,7 @@ export default {
   },
   ko: {
     "so.btn": "팔로우", "so.title": "PathForward 팔로우하기", "so.soon": "준비 중",
-    "so.xhs": "샤오훙수 (RED)", "so.instagram": "Instagram", "so.facebook": "Facebook",
+    "so.xhs": "샤오훙수 (RedNote)", "so.instagram": "Instagram", "so.facebook": "Facebook",
     "sp.nav": "후원하기", "sp.page": "후원하기",
     "sp.title": "PathForward 후원하기",
     "sp.lead": "PathForward의 모든 내용은 무료이며 앞으로도 무료입니다. 작은 후원금은 pathforwardedu.com 도메인 같은 웹사이트 운영 비용에 쓰입니다.",
@@ -82,7 +82,7 @@ export default {
   },
   ja: {
     "so.btn": "フォロー", "so.title": "PathForward をフォロー", "so.soon": "準備中",
-    "so.xhs": "小紅書（RED）", "so.instagram": "Instagram", "so.facebook": "Facebook",
+    "so.xhs": "小紅書（RedNote）", "so.instagram": "Instagram", "so.facebook": "Facebook",
     "sp.nav": "支援する", "sp.page": "支援する",
     "sp.title": "PathForward を支援する",
     "sp.lead": "PathForward の内容はすべて無料で、これからも無料です。少額の寄付は、pathforwardedu.com のドメインなど、サイトの運営費に使われます。",
