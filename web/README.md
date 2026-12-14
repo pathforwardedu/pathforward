@@ -1,14 +1,14 @@
 # PathForward website (multi-page)
 
 Built with Astro and Starlight. Languages: English (`/en/`), 中文 (`/zh/`), Tiếng Việt (`/vi/`), 한국어 (`/ko/`), 日本語 (`/ja/`).
-Live at https://caelankk.github.io/pathforward-preview/ (GitHub Pages serves the `main` branch of caelankk/pathforward-preview).
+Live at https://pathforwardedu.com/ (GitHub Pages serves the `main` branch of caelankk/pathforward-preview; `public/CNAME` names the domain, and the old address caelankk.github.io/pathforward-preview/ redirects there).
 
 ## Commands (run in this folder)
 
 - `npm install`: install packages (once)
 - `node tools/gen-pages.mjs`: rewrite the small per-language page files (run after changing a page title in any language)
 - `npm run build`: build the site into `dist/`
-- `npm run preview`: open the built site at http://127.0.0.1:4321/pathforward-preview/
+- `npm run preview`: open the built site at http://127.0.0.1:4321/
 
 ## Publishing
 

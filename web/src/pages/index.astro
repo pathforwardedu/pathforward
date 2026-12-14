@@ -2,7 +2,7 @@
 // The bare address opens the site in the visitor's language: a language in the old link (#zh), then the last
 // language they chose, then the browser's language. Without JavaScript, three plain links.
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const site = "https://caelankk.github.io" + base + "/";
+const site = import.meta.env.SITE.replace(/\/$/, "") + base + "/";
 ---
 <!doctype html>
 <html lang="en">

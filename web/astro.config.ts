@@ -2,8 +2,14 @@ import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import { CATEGORIES } from "./src/data/catalog";
 
-const SITE = "https://caelankk.github.io";
-const BASE = "/pathforward-preview";
+// The site's own address. GitHub Pages serves it at the root of pathforwardedu.com (see public/CNAME);
+// the old address caelankk.github.io/pathforward-preview/ is sent here by GitHub.
+const SITE = "https://pathforwardedu.com";
+const BASE = "/";
+
+// Visitor counts: Cloudflare Web Analytics (no cookies, nothing that identifies a person). Paste the token from
+// Cloudflare > Web Analytics > pathforwardedu.com > Manual setup. Empty = no counter on the site.
+const CF_ANALYTICS_TOKEN = "";
 
 // Guide sidebar: one group per category, labels in all three languages
 const sidebar = CATEGORIES.map(c => ({
@@ -41,10 +47,12 @@ export default defineConfig({
       pagination: true,
       credits: false,
       head: [
-        { tag: "meta", attrs: { property: "og:image", content: `${SITE}${BASE}/og.png` } },
+        { tag: "meta", attrs: { property: "og:image", content: `${SITE}${BASE.replace(/\/$/, "")}/og.png` } },
         { tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
         { tag: "meta", attrs: { property: "og:image:height", content: "630" } },
         { tag: "meta", attrs: { name: "twitter:card", content: "summary_large_image" } },
+        // loads after the page (defer), so a slow connection to Cloudflare never holds the page up
+        ...(CF_ANALYTICS_TOKEN ? [{ tag: "script" as const, attrs: { defer: true, src: "https://static.cloudflareinsights.com/beacon.min.js", "data-cf-beacon": JSON.stringify({ token: CF_ANALYTICS_TOKEN }) } }] : []),
         // Page-to-page motion, part 1: runs before the first paint. If the visitor just followed a link inside the
         // site (the header script leaves a note in sessionStorage), mark the page so its body fades in and the
         // current-item pills wait for the sliding ghost. Part 2 is the "page-to-page motion" block in Header.astro.
