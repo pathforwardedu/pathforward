@@ -1,0 +1,25 @@
+# PathForward: free study-in-the-U.S. guidance. Search engines and AI assistants are welcome to read every page.
+
+User-agent: *
+Allow: /
+
+# AI crawlers, named explicitly so it is clear they are allowed
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: DuckAssistBot
+Allow: /
+
+Sitemap: https://pathforwardedu.com/sitemap-index.xml
